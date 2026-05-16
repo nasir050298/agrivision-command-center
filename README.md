@@ -78,6 +78,36 @@ Backend:
 http://localhost:5000
 ```
 
+## Future Improvements
+
+The current version of AgriVision Command Center is a portfolio/demo project. In future versions, the following improvements can be added to make the system more complete, scalable, and production-ready:
+
+- Database integration using MongoDB or PostgreSQL for persistent farm, crop, sensor, and user data
+- Secure authentication with password hashing, JWT refresh tokens, and role-based access control
+- Separate dashboards for Admin, Agronomist, Farmer, Field Manager, and Technician
+- Real IoT device integration for soil moisture, temperature, humidity, pH, light intensity, and water-level sensors
+- Live sensor data streaming with historical sensor trend analysis
+- Weather API integration for rainfall, temperature, wind, humidity, and irrigation recommendations
+- UAV image upload and field inspection management
+- NDVI/vegetation index analysis from UAV or satellite images
+- AI-based crop disease detection from uploaded leaf or field images
+- Pest-risk prediction based on weather, crop type, and field condition
+- Smart irrigation recommendation system based on soil moisture and weather forecast
+- Fertilizer and pesticide recommendation module based on crop stage and soil condition
+- Farm task management with worker assignment and progress tracking
+- Crop calendar for sowing, irrigation, fertilization, pesticide spraying, and harvesting schedules
+- Harvest yield prediction using historical farm and environmental data
+- Inventory management with low-stock alerts for seeds, fertilizer, pesticide, and machinery
+- Expense, profit, and farm financial analytics
+- Field boundary mapping using GPS or map-based tools
+- Real-time alerts through email, SMS, or mobile notifications
+- Report export features for PDF, Excel, and CSV
+- Multilingual support for farmers in different regions
+- Mobile app support for field workers and farmers
+- Cloud image storage for UAV images, crop photos, and inspection reports
+- Admin activity logs and audit trail
+- Deployment support using Docker, Nginx, and cloud hosting platforms
+
 ## Security Notice
 
 This project is for educational, portfolio, and demonstration purposes. It is not production-ready without database integration, secure password hashing, input validation, stronger role permissions, audit logs, and deployment hardening.
